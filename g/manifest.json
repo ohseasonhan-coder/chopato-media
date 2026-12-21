@@ -1,4 +1,9 @@
 {
+ "g/no3.html": {
+  "content_id": "2f257622-f471-495e-ba44-5590f8df5cf1",
+  "title": "바바디토 뽑아쓰는 건조기 시트 40p, 2개, 사기 전에 정리했어요",
+  "first": "2026-12-21T21:34:30.479738+09:00"
+ },
  "g/1578aa61.html": {
   "content_id": "1578aa61-85e5-49d5-a44f-32ebcd88e325",
   "title": "락앤락 쌀통 10kg + 5kg 세트, 두 통 수납 공간과 밀폐 조건부터 살펴봐요",
@@ -7,6 +12,10 @@
  "_checks": {
   "g/1578aa61.html": {
    "digest": "98fe676f325bf9e6",
+   "issues": []
+  },
+  "g/no3.html": {
+   "digest": "190e653ff20bf73c",
    "issues": []
   }
  }
